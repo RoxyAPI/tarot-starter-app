@@ -7,6 +7,8 @@
 
 Open-source React Native (Expo) template for a tarot reading app: daily card, three-card spread, Celtic Cross, yes / no divination, and the full 78-card Rider-Waite-Smith deck. Built on the [Roxy](https://roxyapi.com) Tarot API and the official [@roxyapi/sdk](https://www.npmjs.com/package/@roxyapi/sdk). One API key, every tarot endpoint, full control over your native UI.
 
+MIT licensed. Runs on a RoxyAPI key: a free 14-day trial key on request at [roxyapi.com/contact](https://roxyapi.com/contact?subject=trial), or any plan from $39 a month for every domain.
+
 Fork it, set one environment variable, and ship.
 
 ## Screenshots
@@ -63,7 +65,7 @@ npm install
 
 ### 2. Get your API key
 
-Get instant access at **[roxyapi.com/pricing](https://roxyapi.com/pricing)**. One key unlocks every tarot endpoint. Add it to `.env`:
+Get instant access at **[roxyapi.com/pricing](https://roxyapi.com/pricing)**, or ask for a free 14-day trial key at [roxyapi.com/contact](https://roxyapi.com/contact?subject=trial). One key unlocks every tarot endpoint. Add it to `.env`:
 
 ```
 EXPO_PUBLIC_ROXY_API_KEY=your-api-key-here
@@ -178,7 +180,7 @@ src/
 
 - **Breadth.** Tarot plus Western astrology, Vedic astrology, forecast, human design, Chinese astrology, feng shui, Mesoamerican astrology, vastu, numerology, kabbalah, biorhythm, ayurveda, I Ching, crystals, dreams, and angel numbers under one key.
 - **Type-safe.** The SDK types come from one OpenAPI pipeline, so response shapes cannot drift from what the API returns.
-- **Eight languages.** Pass `query: { lang }` on the reading endpoints for interpretations in English, Hindi, Turkish, Spanish, German, Portuguese, French, or Russian.
+- **10+ languages.** Pass `query: { lang }` on the reading endpoints for interpretations in languages including English, Hindi, Turkish, Spanish, German, Portuguese, French, and Russian.
 - **Remote MCP.** Connect AI agents to every tarot endpoint at `roxyapi.com/mcp/tarot`, no local setup.
 
 ## Links
